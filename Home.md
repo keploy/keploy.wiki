@@ -1,15 +1,15 @@
-![Keploy Logo](https://camo.githubusercontent.com/703f03885b2eb91fb5ad2105584d96f189d42e6ed80b59a1ad6802ebde22b0ab/68747470733a2f2f646f63732e6b65706c6f792e696f2f696d672f6b65706c6f792d6c6f676f2d6461726b2e7376673f733d32303026763d34)
-<br>
+![Keploy Logo](https://avatars.githubusercontent.com/u/92252339?s=200&v=4)
+
 # Welcome to the Keploy wiki!!
 
 ## **What is Keploy?**
-🧑‍🏫 Keploy is an open-source, developer-centric backend testing tool. It makes backend testing easy and productive for engineering teams. Plus, it's easy-to-use, powerful and extensible.
-
-Keploy creates test cases and data mocks/stubs from user traffic by recording API calls and DB queries, significantly speeding up releases and enhancing reliability.
+🧑‍🏫 Keploy is a 100% open source platform that contributes towards making E2E testing easy for developers by eliminating the need for writing test-cases and data mocks. It record test cases by capturing all network calls for an API request and replaying them later during testing. Mocks are automatically generated with the actual request/responses.
 
 ## **Languages Supported**
 🤝 Keploy currently supports and works well with the following languages: <br>
+![Rust](https://img.shields.io/badge/rust-%23ED8B00?style=for-the-badge&logo=rust&logoColor=ffdd54)
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![C#](https://img.shields.io/badge/csharp-3670A0?style=for-the-badge&logo=csharp&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
