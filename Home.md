@@ -2,7 +2,7 @@
    <img align="center" src="https://docs.keploy.io/img/keploy-logo-dark.svg?s=200&v=4" />
 </p>
 
-<h1 align="center">🌟 Welcome to the Keploy Wiki 🌟</h1>
+<h1 align="center">Welcome to the Keploy Wiki</h1>
 
 ## **What is Keploy?**
 🧑‍🏫 Keploy is a 100% open source platform that contributes towards making E2E testing easy for developers by eliminating the need for writing test-cases and data mocks. It record test cases by capturing all network calls for an API request and replaying them later during testing. Mocks are automatically generated with the actual request/responses.
@@ -63,7 +63,7 @@ Whether you're a newbie coder or a wizard 🧙‍♀️, your perspective is gol
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UC6OTg7F4o0WkmNtSoob34lg)
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/Keployio)
 
-## ✨ Resources!
+## Resources!
 🤔 [FAQs](https://keploy.io/docs/keploy-explained/faq/)
 
 🕵️‍️ [Why Keploy](https://keploy.io/docs/keploy-explained/why-keploy/)
