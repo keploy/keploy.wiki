@@ -1,4 +1,4 @@
-# Hacktoberfest 2022 🍁
+# Hacktoberfest 2024 🍁
 ## About the Event
 Celebrate Open Source with Hacktoberfest
 [Hacktoberfest'24](https://hacktoberfest.com/) is a month-long celebration of open-source software run by DigitalOcean. Hacktoberfest is open to everyone, from first-time contributors to seasoned open-source developers. Your open-source journey begins with a pull request.
