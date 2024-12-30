@@ -68,3 +68,17 @@
 - **Relevance**: It should give a clear description of the page content.
 - **Uniqueness**: Each page should have a unique meta description.
 - **Clickbait**: Meta desc should encourage people to click.
+
+---
+
+Tools:
+Use the following tools for a thorough overview of your chosen keyword.
+
+[SEMrush](https://www.semrush.com/analytics/keywordoverview/?db=us)
+[Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/)
+[AnswerThePublic](https://answerthepublic.com/)
+[Ahrefs Keyword Explorer](https://ahrefs.com/keywords-explorer)
+[Keyword Surfer](https://surferseo.com/keyword-surfer/)
+
+Tools added by courtesy of [@trivedi-khushi](https://github.com/trivedi-khushi/)
+---
