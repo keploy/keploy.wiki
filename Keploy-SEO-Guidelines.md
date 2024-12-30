@@ -81,4 +81,5 @@ Use the following tools for a thorough overview of your chosen keyword.
 [Keyword Surfer](https://surferseo.com/keyword-surfer/)
 
 Tools added by courtesy of [@trivedi-khushi](https://github.com/trivedi-khushi/)
+
 ---
