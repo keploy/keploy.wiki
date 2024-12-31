@@ -45,7 +45,10 @@
 - **Primary Keyword Density**: 1-2%
 - **Secondary Keyword**: 0.75-1%
 - **Tertiary Keyword**: 0.5-0.75%
-- **LSI keyword**: 0.75-1% ( optional)
+- **LSI keyword**: 0.75-1% (optional)
+
+- Search volume - Greater than 400 searches per month, is considered to be an ideal search volume. Volume could range from 400-2000 searches per month for a given keyword.
+- Keyword Variation: Aim for variations to make up around 0.5-1% of the total word count. Maintain a good readability of the keyword variations.
 
 ## Internal Linking
 - **Keywords**: Try interlinking core/brand keywords + ones relevant to the topic.
@@ -71,7 +74,7 @@
 
 ---
 
-Tools:
+## Tools:
 Use the following tools for a thorough overview of your chosen keyword.
 
 - [SEMrush](https://www.semrush.com/analytics/keywordoverview/?db=us)
