@@ -16,6 +16,7 @@
 ## Blog/Hub Content Structure
 - **Intro**: Short (not more than two paras, 5-6 lines each). Don’t have a huge build-up. Simply highlight the problem statement in 3-4 lines and start with the solution.
 - **Keyword**: must be in 1st para/1st 10% of the content.
+- **Length**: Minimum 700 words
 - **Quality and Credibility**: Accurate, Authoritative, Up-to-date, Complementary, Credible, Transparent, and Contextual. Add content guidelines for credibility.
   - For Bing, assessments consider site purpose, usability, authority factors like reputation, level of discourse, fact vs. opinion distinction, and content origination. For this, we have to build links on the brand name, which is already more than enough; more PR will help; we are already adding content guidelines, which will allow our credibility score.
   - For Bing, content nature doesn’t typically affect rankings unless it’s offensive or harmful, in which case it’s downgraded or restricted.
