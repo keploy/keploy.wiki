@@ -87,7 +87,8 @@ Use the following tools for a thorough overview of your chosen keyword.
 - [Toolzap](https://toolszap.com)
 - [Contentpace](https://contentpace.com)
 - [Quillbot](https://quillbot.com)
+- [ProSeoTool](https://proseotools.us/)
 
-Tools added by courtesy of [@trivedi-khushi](https://github.com/trivedi-khushi/)
+Tools added by courtesy of [@amaan-bhati](https://github.com/amaan-bhati/)
 
 ---
