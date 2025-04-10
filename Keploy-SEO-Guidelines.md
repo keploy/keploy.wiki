@@ -83,6 +83,10 @@ Use the following tools for a thorough overview of your chosen keyword.
 - [AnswerThePublic](https://answerthepublic.com/)
 - [Ahrefs Keyword Explorer](https://ahrefs.com/keywords-explorer)
 - [Keyword Surfer](https://surferseo.com/keyword-surfer/)
+- [Clarity](https://clarity.microsoft.com)
+- [Toolzap](https://toolszap.com)
+- [Contentpace](https://contentpace.com)
+- [Quillbot](https://quillbot.com)
 
 Tools added by courtesy of [@trivedi-khushi](https://github.com/trivedi-khushi/)
 
