@@ -92,3 +92,54 @@ Use the following tools for a thorough overview of your chosen keyword.
 Tools added by courtesy of [@amaan-bhati](https://github.com/amaan-bhati/)
 
 ---
+
+
+# Instagram Post Guidelines  
+
+As part of the Writers Program, every blog must include an **Instagram carousel post**.  
+
+## Design Requirements  
+- **Dimensions:** `1080 × 1350 px` (Instagram portrait size)  
+- **Slides per Post:** 4–7 slides (can be more if needed)  
+- **Theme:** Dark mode (to match Keploy’s Instagram aesthetic, you can take reference from this post: [@keploy.io](https://www.instagram.com/p/DNx_EXA5jZy/?img_index=1)  )  
+- **Fonts:** Use clean, modern fonts like:  
+  - Helvetica (Regular/Bold)  
+  - Poppins (Rounded)  
+  - Roboto  
+  - Open Sans  
+
+### **Slide 1 (Cover)**  
+- Blog topic/keyword as **title**  
+- Bold, modern typography  
+- Minimal clutter  
+
+---
+
+## Content Guidelines  
+- **Keep it short & crisp**: 3–5 bullets per slide  
+- **Tone:** Educational + engaging (not robotic or AI-generated)  
+- **Structure suggestion:**  
+  1. Intro / Definition (what/why)  
+  2. Key Insights (2–3 slides)  
+  3. Benefits / Examples  
+  4. Outro / CTA (*Follow @Keploy for more!*)  
+
+---
+
+## Reusable Templates  
+- Writers only need to **design one template once**.  
+- For every new blog, reuse the template and just update the **content**.  
+- The use of the same template is optional, you can create a template with a diffrent design too but sticking to one design is preferable since it would be easier and faster for you to do so.
+- Tools preferred: Canva / Figma, you can choose a tool of your choice too. 
+
+---
+
+## Recognition for Writers  
+We want to **celebrate contributors**:  
+- Every carousel will give **shoutouts** to the writer & creator  
+- You can add your **photo (circular)** + **name + Instagram ID** on the post itself  
+- We’ll **tag / mention / or collaborate with you** on Instagram (your choice)  
+
+---
+
+The Instagram carousel is a **snackable version of your blog 🍿** — something engaging enough to bring readers to the full content!  
