@@ -32,7 +32,7 @@
   - For Bing, content nature doesn't typically affect rankings unless it's offensive or harmful, in which case it's downgraded or restricted.
 - **Relevance**: The content should be relevant. (We are already doing this for Google)
   - For Bing, the relevance is determined by how well content matches search intent, including direct matches, semantic equivalents, and covering multiple potential intents.
-- **Readability**: Keep the whole blog/hub content concise and concise. Refer to how [[BrowserStack writes its guides](https://www.browserstack.com/guide/regression-testing)](https://www.browserstack.com/guide/regression-testing).
+- **Readability**: Keep the whole blog/hub content concise and concise. Refer to how [BrowserStack writes its guides](https://www.browserstack.com/guide/regression-testing).
   - For Bing, key ranking parameters include relevance, quality and credibility, user engagement, freshness (but balanced with the need for long-term relevance, and old content needs to be refreshed with new information), location, and language.
 - **Guidelines**: Refer to the writing style of BrowserStack, TestSigma, and Katalon.
 - Small paragraphs to increase readability, a paragraph must not be more than 4 lines
@@ -93,18 +93,18 @@
 ## Tools:
 Use the following tools for a thorough overview of your chosen keyword.
 
-- [[SEMrush](https://www.semrush.com/analytics/keywordoverview/?db=us)](https://www.semrush.com/analytics/keywordoverview/?db=us)
-- [[Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/)](https://ads.google.com/home/tools/keyword-planner/)
-- [[AnswerThePublic](https://answerthepublic.com/)](https://answerthepublic.com/)
-- [[Ahrefs Keyword Explorer](https://ahrefs.com/keywords-explorer)](https://ahrefs.com/keywords-explorer)
-- [[Keyword Surfer](https://surferseo.com/keyword-surfer/)](https://surferseo.com/keyword-surfer/)
-- [[Clarity](https://clarity.microsoft.com/)](https://clarity.microsoft.com)
-- [[Toolzap](https://toolszap.com/)](https://toolszap.com)
-- [[Contentpace](https://contentpace.com/)](https://contentpace.com)
-- [[Quillbot](https://quillbot.com/)](https://quillbot.com)
-- [[ProSeoTool](https://proseotools.us/)](https://proseotools.us/)
+- [SEMrush](https://www.semrush.com/analytics/keywordoverview/?db=us)
+- [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/)
+- [AnswerThePublic](https://answerthepublic.com/)
+- [Ahrefs Keyword Explorer](https://ahrefs.com/keywords-explorer)
+- [Keyword Surfer](https://surferseo.com/keyword-surfer/)
+- [Clarity](https://clarity.microsoft.com/)
+- [Toolzap](https://toolszap.com/)
+- [Contentpace](https://contentpace.com/)
+- [Quillbot](https://quillbot.com/)
+- [ProSeoTool](https://proseotools.us/)
 
-Tools added by courtesy of [[@amaan-bhati](https://github.com/amaan-bhati/)](https://github.com/amaan-bhati/)
+Tools added by courtesy of [@amaan-bhati](https://github.com/amaan-bhati/)
 
 ---
 
@@ -116,7 +116,7 @@ As part of the Writers Program, every blog must include an **Instagram carousel 
 ## Design Requirements  
 - **Dimensions:** `1080 × 1350 px` (Instagram portrait size)  
 - **Slides per Post:** 4–7 slides (can be more if needed)  
-- **Theme:** Dark mode (to match Keploy's Instagram aesthetic, you can take reference from this post: [[@keploy.io](https://www.instagram.com/p/DNx_EXA5jZy/?img_index=1)](https://www.instagram.com/p/DNx_EXA5jZy/?img_index=1)  )  
+- **Theme:** Dark mode (to match Keploy's Instagram aesthetic, you can take reference from this post: [@keploy.io](https://www.instagram.com/p/DNx_EXA5jZy/?img_index=1)
 - **Fonts:** Use clean, modern fonts like:  
   - Helvetica (Regular/Bold)  
   - Poppins (Rounded)  
