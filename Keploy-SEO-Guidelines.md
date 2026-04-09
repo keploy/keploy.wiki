@@ -132,6 +132,7 @@ As part of the Writers Program, every blog must include an **Instagram carousel 
 - The use of the same template is optional, you can create a template with a diffrent design too but sticking to one design is preferable since it would be easier and faster for you to do so.
 - Tools preferred: Canva / Figma, you can choose a tool of your choice too. 
 
+
 ---
 
 ## Recognition for Writers  
