@@ -26,7 +26,7 @@
 - Use easy vocab, use shorter paragraphs for better indexing. Add bullet points and listicles to make the content LLM friendly.
 - Readability should be good as per Yoast real-time content analysis: https://yoast.com/research/real-time-content-analysis/ ; Maintain the required % of transition words, check for use of consecutive sentences, and passive voice (use more active voice).
 - Use inclusive and respectful language. Avoid offensive, biased, or judgmental words and phrases that could exclude or stereotype any individual or group.
-- **Length**: Minimum 1500–2500 words
+- **Length**: Minimum 1500–2500 words (should also check what competitors lenght for that keyword)
 - **Quality and Credibility**: Accurate, Authoritative, Up-to-date, Complementary, Credible, Transparent, and Contextual. Add content guidelines for credibility.
   - For Bing, assessments consider site purpose, usability, authority factors like reputation, level of discourse, fact vs. opinion distinction, and content origination. For this, we have to build links on the brand name, which is already more than enough; more PR will help; we are already adding content guidelines, which will allow our credibility score.
   - For Bing, content nature doesn't typically affect rankings unless it's offensive or harmful, in which case it's downgraded or restricted.
@@ -82,7 +82,7 @@
 - **Clickbait**: Meta desc should encourage people to click.
 
 ## Meta Title
-- Use Primary Keyword, preferably towards the beginning of the meta title.
+- Use Primary Keyword, preferably towards the beginning of the meta title. (Use numbers if needed)
 - Character limit: ≤ 60 characters
 - Keep search intent in mind while writing meta titles.
 - Should not be an exact copy of competitors' meta titles.
